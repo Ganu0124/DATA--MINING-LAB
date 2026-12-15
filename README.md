@@ -5,7 +5,6 @@
 <p align="center">
   <i>Data Mining programs and implementations built with Python and Jupyter Notebook.</i>
 </p>
-kjjkjkjkkkkkkkkkkkkkkkkkkkkjjjjjkjkjkjkjkjkjkjkjkjk
 
 ---
 
